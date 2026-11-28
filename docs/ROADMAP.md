@@ -32,3 +32,8 @@ Remain at the current 0.1.0 / planned baseline until the first portable domain m
 - Verified [Applications node validation #46124407971](https://github.com/SilverCrow2323/PSBBV-Applications/actions/runs/46124407971) on `fcc6d89`.
 - The node manifest and schema contract checks passed. Package inspection remains a distinct capability with its own acceptance tests.
 - Remaining gate: integrate the Applications node with Core registration and validate VPK inspection/launch behavior on Vita.
+
+## Release readiness verification — 2026-11-28
+
+- Workflow evidence: https://github.com/SilverCrow2323/PSBBV-Applications/actions/runs/46179976407.
+- The node-identity contract passed on `fdaecc8`. This is a manifest/contract result, not evidence that third-party application packages install or launch on Vita. Keep package inspection, provenance and on-device launch tests as separate gates.
