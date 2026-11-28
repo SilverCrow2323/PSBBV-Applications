@@ -26,3 +26,9 @@ Manifest identity and schema checks pass; capabilities and permissions match the
 
 ## Release target
 Remain at the current 0.1.0 / planned baseline until the first portable domain model and Vita integration are both implemented and qualified.
+
+## Evening integration evidence — 2026-11-28
+
+- Verified [Applications node validation #46124407971](https://github.com/SilverCrow2323/PSBBV-Applications/actions/runs/46124407971) on `fcc6d89`.
+- The node manifest and schema contract checks passed. Package inspection remains a distinct capability with its own acceptance tests.
+- Remaining gate: integrate the Applications node with Core registration and validate VPK inspection/launch behavior on Vita.
