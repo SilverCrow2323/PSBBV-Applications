@@ -25,3 +25,8 @@ Validate metadata and paths, bound reads and allocations, keep operations cancel
 
 ## Verified baseline
 The node manifest is present and declares availability=planned. The current repository status is bootstrap/contract work; future features must not be presented as working until implementation and tests land. The staged delivery plan is in docs/ROADMAP.md.
+
+
+## Core contract synchronization — 2026-11-29
+
+This node uses `manifestVersion: 1` for the manifest shape and `apiVersion: 1.0` for its Core interface; `version` remains the Applications node's own semantic version. The authoritative lifecycle and compatibility rules are tracked in [PSBBV Core contract PR #8](https://github.com/SilverCrow2323/PSBBV/pull/8). The local schema is a byte-identical pinned copy for offline CI validation (blob SHA-1 `624f8a3e5d5363be480489a955157b7b11900fda`).
